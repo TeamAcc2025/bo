@@ -50,6 +50,9 @@ even when the environment's live skill catalog omits it.
 Before choosing a BO work phase or using connected services, read
 `docs/agents/workflows.md` for transitions, approval gates, and capability preflights.
 
+For Ponytail, read [usage and scope](docs/agents/ponytail.md). If the live skill
+catalog omits it, read `.agents/skills/ponytail/SKILL.md` directly when invoked.
+
 ### Issue tracker
 
 Tasks and specs live in GitHub Issues for `TeamAcc2025/bo`. When reading or
