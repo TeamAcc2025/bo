@@ -10,6 +10,6 @@
     "sandcastle:smoke": "timeout --signal=TERM --kill-after=5s 120s node .sandcastle/smoke.mjs"
   },
   "devDependencies": {
-    "@ai-hero/sandcastle": "0.12.0"
+    "@ai-hero/sandcastle": "0.14.1"
   }
 }
